@@ -1,6 +1,10 @@
-𝑉𝑖𝑎-𝑆𝑦𝑠𝑡𝑒𝑚
+𝑉𝑖𝑎𝑆𝑦𝑠𝑡𝑒𝑚
 
 <p align="center">
+  <img src="assets/viasystem-banner.png" width="100%" alt="ViaSystem Banner">
+</p><p align="center">
+  <img src="assets/viasystem-logo.png" width="160" alt="ViaSystem Logo">
+</p><p align="center">
   <strong>𝑉𝑖𝑎𝑉𝑒𝑟𝑠𝑖𝑜𝑛 + 𝑉𝑖𝑎𝐵𝑎𝑐𝑘𝑤𝑎𝑟𝑑𝑠</strong>
   <br>
   <em>United in One Plugin.</em>
@@ -8,7 +12,7 @@
   <img src="https://img.shields.io/badge/Minecraft-Plugin-3DAAFF?style=for-the-badge" alt="Minecraft Plugin">
   <img src="https://img.shields.io/badge/Software-Paper-orange?style=for-the-badge" alt="Paper">
   <img src="https://img.shields.io/badge/Project-ViaSystem-blue?style=for-the-badge" alt="ViaSystem">
-</p>----
+</p>---
 
 𝑨𝒃𝒐𝒖𝒕
 
