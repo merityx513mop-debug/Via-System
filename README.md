@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Minecraft-Plugin-3DAAFF?style=for-the-badge" alt="Minecraft Plugin">
   <img src="https://img.shields.io/badge/Software-Paper-orange?style=for-the-badge" alt="Paper">
   <img src="https://img.shields.io/badge/Project-ViaSystem-blue?style=for-the-badge" alt="ViaSystem">
-</p>-----
+</p>----
 
 𝑨𝒃𝒐𝒖𝒕
 
